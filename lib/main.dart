@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:profile_resume/profile_detail_page.dart';
+import 'package:profile_resume/pages/profile_detail_page.dart';
 
 void main() {
   runApp(const MyApp());

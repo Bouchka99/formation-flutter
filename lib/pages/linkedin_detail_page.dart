@@ -239,7 +239,7 @@ class _StatCard extends StatelessWidget {
   final String value;
   final String label;
 
-    _StatCard({
+    const _StatCard({
     required this.icon,
     required this.value,
     required this.label,
